@@ -42,16 +42,13 @@ export default function Navbar({ name }: { name: string }) {
 
           <a
             href="#top"
-            className="flex items-center gap-2.5 rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+            className="flex items-center rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
           >
             <img
               src="/images/logo.png"
-              alt=""
-              className="block h-11 w-auto"
+              alt={name}
+              className="block h-12 w-auto"
             />
-            <span className="font-display text-lg font-bold tracking-tight text-ink">
-              {name}
-            </span>
           </a>
 
           <nav className="hidden items-center gap-7 md:flex" aria-label="Main navigation">
@@ -86,12 +83,7 @@ export default function Navbar({ name }: { name: string }) {
         aria-label="Mobile navigation"
       >
         <div className="mb-6 flex items-center justify-between border-b border-line pb-4">
-          <div className="flex items-center gap-2.5">
-            <img src="/images/logo.png" alt="" className="block h-10 w-auto" />
-            <span className="font-display text-base font-bold tracking-tight text-ink">
-              {name}
-            </span>
-          </div>
+          <img src="/images/logo.png" alt={name} className="block h-11 w-auto" />
           <button
             type="button"
             onClick={() => setOpen(false)}
